@@ -1,0 +1,6 @@
+/tg_venv
+/tg_env_v2
+*.session
+creds.yml
+*.parquet
+split_dates.yml

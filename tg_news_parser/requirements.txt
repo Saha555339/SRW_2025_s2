@@ -1,0 +1,6 @@
+pandas
+Telethon
+numpy
+PyYAML
+pyarrow
+loguru
